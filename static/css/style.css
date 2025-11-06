@@ -1,0 +1,61 @@
+body {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero-section {
+    background: url('../images/gym-hero.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.7);
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navbar {
+    background-color: #000 !important;
+}
+
+.btn-primary {
+    background-color: #00ff00;
+    border-color: #00ff00;
+}
+
+.btn-primary:hover {
+    background-color: #00cc00;
+    border-color: #00cc00;
+}
+
+.btn-secondary {
+    background-color: #ff0000;
+    border-color: #ff0000;
+}
+
+.btn-secondary:hover {
+    background-color: #cc0000;
+    border-color: #cc0000;
+}
+
+.btn-info {
+    background-color: #00ffff;
+    border-color: #00ffff;
+    color: #000;
+}
+
+.btn-info:hover {
+    background-color: #00cccc;
+    border-color: #00cccc;
+}
